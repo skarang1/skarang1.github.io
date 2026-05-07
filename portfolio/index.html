@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahithi Karangala | Software Engineer</title>
+  <meta name="description" content="Sahithi Karangala — MS Software Engineering at ASU. Full-stack developer specializing in microservices, DevOps, and cloud-native applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ───────── NAVIGATION ───────── -->
+  <nav id="navbar">
+    <a href="#hero" class="logo">SK</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-moon" id="theme-icon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ───────── HERO ───────── -->
+  <section id="hero">
+    <div class="hero-content">
+      <span class="greeting fade-in-up">Hi, I'm</span>
+      <h1 class="hero-name fade-in-up">Sahithi Karangala</h1>
+      <div class="typewriter-wrapper fade-in-up">
+        <span id="typewriter"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-desc fade-in-up">
+        MS Software Engineering student at Arizona State University, passionate about
+        building scalable full-stack applications, microservices, and DevOps pipelines.
+      </p>
+      <div class="hero-cta fade-in-up">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-socials fade-in-up">
+        <a href="https://github.com/skarang1" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/sahithi-karangala" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:sahithikarangala55@gmail.com" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-graphic" aria-hidden="true">
+      <div class="code-card">
+        <div class="code-dots"><span></span><span></span><span></span></div>
+        <pre><code><span class="c-keyword">const</span> <span class="c-var">sahithi</span> = {
+  <span class="c-key">role</span>: <span class="c-str">"Software Engineer"</span>,
+  <span class="c-key">stack</span>: [<span class="c-str">"Spring Boot"</span>, <span class="c-str">"React"</span>,
+          <span class="c-str">"Docker"</span>, <span class="c-str">"AWS"</span>],
+  <span class="c-key">focus</span>: <span class="c-str">"Microservices & DevOps"</span>,
+  <span class="c-key">status</span>: <span class="c-str">"Open to opportunities"</span> <span class="c-comment">✓</span>
+};</code></pre>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ───────── ABOUT ───────── -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a software engineer pursuing my Master of Science in Software Engineering at
+            <strong>Arizona State University</strong> (graduating Dec 2025). With a background in
+            Electronics and Communication Engineering from <strong>IIT (ISM) Dhanbad</strong>,
+            I bridge hardware intuition with modern software architecture.
+          </p>
+          <p>
+            I currently work as a <strong>Research Lab Assistant</strong> in ASU's Software Engineering Lab,
+            where I build CI/CD pipelines, containerize testing environments with Docker, and mentor students on
+            DevOps practices. My work reduced manual testing efforts by 80% and cut API test failures by 40%.
+          </p>
+          <p>
+            I love building production-ready systems — from real-time communication platforms with sub-500ms
+            latency to containerized microservices deployed on AWS and Kubernetes.
+          </p>
+        </div>
+        <div class="about-cards reveal">
+          <div class="stat-card">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Projects Shipped</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">80%</span>
+            <span class="stat-label">Testing Effort Reduced</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">2</span>
+            <span class="stat-label">Degrees</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">ASU</span>
+            <span class="stat-label">MS Software Engineering</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── SKILLS ───────── -->
+  <section id="skills" class="section alt-bg">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3>Languages</h3>
+          <div class="tag-group">
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Java</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Web &amp; Frameworks</h3>
+          <div class="tag-group">
+            <span class="tag">React.js</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag">HTMX</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag">JUnit</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <h3>Databases &amp; Tools</h3>
+          <div class="tag-group">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Kubernetes</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Jenkins</span>
+            <span class="tag">Git</span>
+            <span class="tag">Postman</span>
+            <span class="tag">Gradle</span>
+            <span class="tag">Jira</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-icon"><i class="fas fa-sitemap"></i></div>
+          <h3>Methodologies</h3>
+          <div class="tag-group">
+            <span class="tag">Agile/Scrum</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Microservices</span>
+            <span class="tag">DevOps</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">WebSockets</span>
+            <span class="tag">OpenAPI</span>
+            <span class="tag">GitHub Actions</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-icon"><i class="fas fa-robot"></i></div>
+          <h3>AI Dev Tools</h3>
+          <div class="tag-group">
+            <span class="tag">GitHub Copilot</span>
+            <span class="tag">ChatGPT</span>
+            <span class="tag">Warp</span>
+            <span class="tag">Mintlify</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── EXPERIENCE ───────── -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Research Lab Assistant</h3>
+                <p class="timeline-org">Software Engineering Lab, SCAI — Arizona State University</p>
+              </div>
+              <span class="timeline-period">Feb 2026 – Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Designed and maintained Postman collections with 30+ REST API endpoint tests (status codes, response time, data validation) integrated via Newman into Jenkins CI/CD using Docker containers — reduced test failures by <strong>40%</strong>.</li>
+              <li>Implemented a CI/CD pipeline integrating Newman tests with Jenkins, cutting manual testing efforts by <strong>80%</strong> and catching API-breaking changes before production.</li>
+              <li>Mentored students on CI/CD pipelines, Docker containerization, and infrastructure-as-code; led weekly lab sessions on Jenkins, Kubernetes, and GitHub Actions.</li>
+            </ul>
+            <div class="tag-group small">
+              <span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">Postman</span>
+              <span class="tag">CI/CD</span><span class="tag">Kubernetes</span><span class="tag">GitHub Actions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Desk Assistant</h3>
+                <p class="timeline-org">University Housing — Arizona State University, Polytechnic Campus</p>
+              </div>
+              <span class="timeline-period">May 2024 – Dec 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Provided front-desk service, building access control, and safety support ensuring compliance with University Housing policies.</li>
+              <li>Managed administrative tasks, facility issue reporting, key security, and staff communications to support daily hall operations.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── PROJECTS ───────── -->
+  <section id="projects" class="section alt-bg">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="featured">Featured</button>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <div class="projects-loading">
+          <i class="fas fa-circle-notch fa-spin"></i> Loading projects…
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── CONTACT ───────── -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <p class="contact-intro reveal">
+        I'm actively looking for full-time software engineering roles and internships.
+        Whether you have a question or just want to say hi — my inbox is always open!
+      </p>
+      <div class="contact-cards reveal">
+        <a href="mailto:sahithikarangala55@gmail.com" class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">sahithikarangala55@gmail.com</span>
+        </a>
+        <a href="https://linkedin.com/in/sahithi-karangala" target="_blank" rel="noopener" class="contact-card">
+          <i class="fab fa-linkedin"></i>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">sahithi-karangala</span>
+        </a>
+        <a href="https://github.com/skarang1" target="_blank" rel="noopener" class="contact-card">
+          <i class="fab fa-github"></i>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/skarang1</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── FOOTER ───────── -->
+  <footer>
+    <p id="footer-copy">© 2025 Sahithi Karangala · Gilbert, Arizona</p>
+    <button id="admin-trigger" aria-label="Admin access" title="Admin">
+      <i class="fas fa-lock"></i>
+    </button>
+  </footer>
+
+  <!-- ───────── ADMIN MODAL ───────── -->
+  <div id="admin-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Close"><i class="fas fa-times"></i></button>
+
+      <!-- Login screen -->
+      <div id="admin-login">
+        <h2 id="admin-modal-title"><i class="fas fa-lock"></i> Admin Login</h2>
+        <p class="modal-hint">Enter your admin password to manage projects.</p>
+        <div class="input-group">
+          <input type="password" id="admin-password" placeholder="Password" autocomplete="current-password" />
+          <button id="login-btn" class="btn-primary">Login</button>
+        </div>
+        <p id="login-error" class="error-msg hidden">Incorrect password. Try again.</p>
+      </div>
+
+      <!-- Dashboard -->
+      <div id="admin-dashboard" class="hidden">
+        <h2 id="admin-modal-title"><i class="fas fa-tools"></i> Admin Panel</h2>
+
+        <form id="add-project-form" novalidate>
+          <h3>Add New Project</h3>
+          <div class="form-row">
+            <label for="proj-title">Title <span class="req">*</span></label>
+            <input type="text" id="proj-title" placeholder="e.g. Real-Time Chat App" required />
+          </div>
+          <div class="form-row">
+            <label for="proj-desc">Description <span class="req">*</span></label>
+            <textarea id="proj-desc" rows="3" placeholder="Describe what the project does and what makes it impressive…" required></textarea>
+          </div>
+          <div class="form-row">
+            <label>Tags <span class="req">*</span></label>
+            <div class="tags-input-wrapper">
+              <div id="tags-display" class="tags-display"></div>
+              <input type="text" id="tag-input" placeholder="Type a tag and press Enter or comma" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-row">
+              <label for="proj-github">GitHub Link <span class="opt">(optional)</span></label>
+              <input type="url" id="proj-github" placeholder="https://github.com/skarang1/…" />
+            </div>
+            <div class="form-row">
+              <label for="proj-demo">Live Demo <span class="opt">(optional)</span></label>
+              <input type="url" id="proj-demo" placeholder="https://yourapp.com" />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-row">
+              <label for="proj-period">Period <span class="opt">(optional)</span></label>
+              <input type="text" id="proj-period" placeholder="e.g. Jan 2025 – May 2025" />
+            </div>
+            <div class="form-row checkbox-row">
+              <label class="checkbox-label">
+                <input type="checkbox" id="proj-featured" />
+                <span>Mark as Featured</span>
+              </label>
+            </div>
+          </div>
+          <p id="form-error" class="error-msg hidden"></p>
+          <button type="submit" class="btn-primary full-width">
+            <i class="fas fa-plus"></i> Add Project
+          </button>
+        </form>
+
+        <div class="admin-divider"></div>
+
+        <h3>Manage Projects</h3>
+        <p class="modal-hint">These are admin-added projects stored in your browser. Export to permanently save them.</p>
+        <div id="admin-projects-list"></div>
+
+        <div class="admin-actions">
+          <button id="export-btn" class="btn-outline">
+            <i class="fas fa-download"></i> Export projects.json
+          </button>
+          <button id="logout-btn" class="btn-ghost">
+            <i class="fas fa-sign-out-alt"></i> Logout
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Full-Stack Email Microservice",
+    "description": "A production-ready email campaign platform built with Spring Boot and containerized with Docker Compose. Enables administrators to launch targeted marketing campaigns via RESTful APIs (GET, POST, DELETE) with AWS SES for reliable, scalable delivery. Backed by PostgreSQL for data persistence with comprehensive API documentation.",
+    "tags": ["Spring Boot", "HTMX", "PostgreSQL", "Docker", "AWS SES", "REST APIs", "Agile/Scrum"],
+    "github": null,
+    "demo": null,
+    "period": "Aug 2025 – Nov 2025",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Real-Time Communication Platform",
+    "description": "A WebRTC-powered P2P communication platform achieving sub-500ms media latency. Collaborated in a 4-person team to design a WebSocket signaling server and WebRTC media system supporting live video/audio calls and instant messaging with NAT traversal via STUN/TURN for diverse network environments.",
+    "tags": ["React.js", "Node.js", "WebRTC", "WebSockets", "JavaScript"],
+    "github": "https://github.com/skarang1/Websockets_RTC",
+    "demo": null,
+    "period": "Sep 2025 – Nov 2025",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Agile Metrics Dashboard",
+    "description": "A Kubernetes-orchestrated microservice platform for computing and visualizing agile defect metrics from GitHub repositories. FastAPI microservice integrated into a scaled Agile delivery platform supporting a consolidated Lean/Kanban team of 23, enabling dynamic metric retrieval across multiple teams.",
+    "tags": ["Python", "FastAPI", "Flask", "MongoDB", "Docker", "Kubernetes", "Vue.js", "CI/CD"],
+    "github": null,
+    "demo": null,
+    "period": "Feb 2025 – May 2025",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "ScrumBoard Simulator",
+    "description": "An enhanced 3,500-line Java-based Scrum simulation tool built collaboratively in Agile two-week sprints. Added new features and bug fixes using Gradle for build management and JUnit for test coverage, improving usability and performance in a team Agile environment.",
+    "tags": ["Java", "JavaFX", "Gradle", "JUnit", "Agile/Scrum", "Git"],
+    "github": null,
+    "demo": null,
+    "period": "Oct 2024 – Nov 2024",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "E-Commerce Clone",
+    "description": "A fully responsive, feature-rich e-commerce platform (Amazon/Flipkart-style) with user login, product filtering, and detailed views. Implemented client-side routing, JWT-based authentication/authorization, and seamless REST API integration. Containerized with Docker for consistent deployment and environment isolation.",
+    "tags": ["JWT", "Docker", "REST APIs", "Authentication", "Responsive Design"],
+    "github": null,
+    "demo": "http://sahithiecomweb.ccbp.tech",
+    "period": "Jan 2022 – Feb 2022",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "Custom Programming Language — Floe",
+    "description": "Designed and implemented a custom programming language called Floe as part of a compiler design course. Built the lexer, parser, and interpreter in Python to handle the Floe language specification, working collaboratively in a team.",
+    "tags": ["Python", "Compiler Design", "Language Design", "Interpreter"],
+    "github": "https://github.com/skarang1/SER502-Floe-Team11",
+    "demo": null,
+    "period": "2024",
+    "featured": false
+  },
+  {
+    "id": 7,
+    "title": "Spam Email Classifier",
+    "description": "A machine learning model that classifies emails as spam or legitimate using natural language processing. Trained on labeled datasets using text vectorization and classification algorithms in Python.",
+    "tags": ["Python", "Machine Learning", "NLP", "Classification"],
+    "github": "https://github.com/skarang1/spam-email-classifier",
+    "demo": null,
+    "period": "2024",
+    "featured": false
+  }
+]
